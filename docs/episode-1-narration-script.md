@@ -1,8 +1,6 @@
-# Episode 1 · Where the Nile Breathes Life · Final narration script (v2, as loaded in the Desk)
+# Episode 1 · Where the Nile Breathes Life · Final narration script (v3, as loaded in both Desks)
 
-> **Numbering note (28 Nov 2026):** the Desk now has six silent star-gods frames after frame 40 (see `episode-1-star-gods-scene.md`), so frames 41–66 below are Desk frames 47–72, and every time from 6:40 on is 30 s later. The spoken lines are unchanged.
-
-*c. 4500 BC · Narrator: **Nebet**, speaking to herself and to us like reading her own diary aloud · English for dubbing · about 2.2 words/second; every line fits its 10-second frame.*
+*c. 4500 BC · Narrator: **Nebet**, years later on the riverbank, speaking to herself and to us like reading her own diary aloud · English for dubbing · about 2.2 words/second; every new line fits its frame.*
 
 ---
 
@@ -12,10 +10,10 @@
 [No voice: wind, water, a single cane flute]
 
 **2 · 0:10 · Old Nebet**
-Should we have a little talk? I wasn't born by this river. Nobody I loved was.
+My name is Nebet. Wedja’s mother… the only name I ever wanted. Should we have a little talk?
 
 **3 · 0:20 · Into the desert** · [Card: I · THE LAKE — Nabta Playa, Western Desert · c. 4500 BC · the last herders of the Green Sahara]
-[No voice: music and ambience]
+I wasn’t born by this river. Nobody I loved was.
 
 **4 · 0:30 · The lake of Nabta**
 I was born beside a lake… in the middle of the desert. Yes. A lake. Out there.
@@ -33,19 +31,19 @@ We lived on their milk… and a little of their blood, drawn from the neck. It s
 We gathered wild sorghum and millet. Nobody planted them. The rain did the planting for us.
 
 **9 · 1:20 · Grinding**
-Every morning the women ground the seed between two stones. You could hear the camp waking up by that sound.
+Every morning my mother ground the seed between two stones. I woke up to that sound every day of my childhood.
 
 **10 · 1:30 · The walk-in well**
 When the dry months came, we dug walk-in wells into the lake bed, and climbed down after the water.
 
 **11 · 1:40 · What we wore**
-We wore the skins of our animals, shells traded from far away, and beads cut from ostrich eggshell.
+We wore the skins of our animals, shells traded from far away, and beads cut from ostrich eggshell. My mother made mine.
 
 **12 · 1:50 · The palette**
 And we painted our eyes with green stone, ground on a palette. To be beautiful. To keep off the glare and the flies.
 
 **13 · 2:00 · Night music**
-At night we danced, and the rattles talked to the stars.
+At night we danced, and the rattles talked to the stars. Later, I hummed those songs to Wedja every night.
 
 **14 · 2:10 · The stone circle**
 Our elders read the sun and the seasons in a circle of standing stones. They knew when the rain was due.
@@ -60,7 +58,7 @@ We buried our dead curled as if asleep, with the most beautiful things we owned:
 So they would not arrive in the next life… with empty hands.
 
 **18 · 2:50 · The water birds**
-Every spring the water birds came. My father said they knew the way to a great river in the east. Remember that.
+Wedja was born the last spring the water birds came. My father said they knew the way to a river. Remember that.
 
 ---
 
@@ -79,10 +77,10 @@ The second year, the birds did not come. That frightened the old ones more than 
 You could count the cattle's ribs from across the camp. You could count ours too.
 
 **23 · 3:40 · Nothing to grind**
-[No voice: music and ambience]
+My milk dried up. Wedja sucked my finger and looked at me as if I could fix it.
 
 **24 · 3:50 · Beads for water**
-I traded my bracelet for water. Then my beads. Then I stopped counting what I traded.
+I traded my bracelet for water. Then my mother’s beads. Then I stopped counting what I traded.
 
 **25 · 4:00 · A poor funeral**
 That year we buried a child with nothing. We had nothing left to give.
@@ -104,10 +102,10 @@ On the ninth night we found water. So had the lions. They were starving too.
 
 ---
 
-## PART 3 · THE STORM PRAYER (5:00–8:00)
+## PART 3 · THE STORM PRAYER (5:00–8:30)
 
 **31 · 5:00 · The calm before** · [Card: III · THE STORM PRAYER]
-[No voice: song begins: hushing wind]
+By morning, there was only me… my son… and my father’s water skin.
 
 **32 · 5:10 · The horizon breathes**
 Then the horizon began to breathe.
@@ -131,94 +129,114 @@ Then the horizon began to breathe.
 [No voice: music and ambience]
 
 **39 · 6:20 · She answers**
-I didn't know their names. I called them anyway.
+I didn’t know their names. I called them anyway. For him.
 
 **40 · 6:30 · The eye**
 [No voice: two seconds of silence]
 
-**41 · 6:40 · She stands**
+**41 · 6:40 · A sky at noon**
+[No voice: Chorus 2, star-gods: Ra · the drums return after the eye's silence]
+
+**42 · 6:45 · The mother and the lioness**
+[No voice: Chorus 2, star-gods: Isis · Sekhmet · Amun]
+
+**43 · 6:50 · The sleeping king**
+[No voice: Chorus 2, star-gods: Osiris · Horus · Thoth / Anubis]
+
+**44 · 6:55 · The cow she gave the sky**
+[No voice: Chorus 2, star-gods: Hathor (held) · optional narration, choir ducked: 'The sky had kept our cow.' (pays off frame 26)]
+
+**45 · 7:00 · The still point**
+[No voice: Chorus 2, star-gods: Ptah · Nephthys · Set / Bastet]
+
+**46 · 7:05 · The last one**
+[No voice: Chorus 2, star-gods: Maat · Khnum · Sobek, then every god flares at once]
+
+**47 · 7:10 · She stands**
 [No voice: chorus 2, rising]
 
-**42 · 6:50 · Among the giants**
+**48 · 7:20 · Among the giants**
 [No voice: music and ambience]
 
-**43 · 7:00 · Set**
+**49 · 7:30 · Set**
 [No voice: music and ambience]
 
-**44 · 7:10 · THE DROP**
+**50 · 7:40 · THE DROP**
 [No voice: BASS DROP]
 
-**45 · 7:20 · Water in the sand**
+**51 · 7:50 · Water in the sand**
 And the last one rose from water. Water… in the middle of the sand.
 
-**46 · 7:30 · The rock**
+**52 · 8:00 · The rock**
 [No voice: choir climax]
 
-**47 · 7:40 · The storm passes**
+**53 · 8:10 · The storm passes**
 [No voice: music and ambience]
 
-**48 · 7:50 · Breath**
+**54 · 8:20 · Breath**
 [No voice: held choir note, then wind and breath]
 
 ---
 
-## PART 4 · THE RIVER PEOPLE (8:00–11:00)
+## PART 4 · THE RIVER PEOPLE (8:30–11:30)
 
-**49 · 8:00 · The little hands** · [Card: IV · THE RIVER PEOPLE — the Badarians, first farmers of Upper Egypt · c. 4400 BC]
+**55 · 8:30 · The little hands** · [Card: IV · THE RIVER PEOPLE — the Badarians, first farmers of Upper Egypt · c. 4400 BC]
 Someone had been here long before us. They left their hands on the wall… or something like hands.
 
-**50 · 8:10 · Our hands**
-So I left ours beside them. Mine, and my son's. So the rock would remember us too.
+**56 · 8:40 · Our hands**
+So I left ours beside them. Mine, and my son’s tiny one. So the rock would remember us too.
 
-**51 · 8:20 · The storm's gift**
+**57 · 8:50 · The storm's gift**
 The storm that tried to bury us… left water in the rocks.
 
-**52 · 8:30 · The water birds**
+**58 · 9:00 · The water birds**
 Then the birds rose and flew east. Water birds do not fly toward nothing.
 
-**53 · 8:40 · His cry**
-I walked until I couldn't. And when I fell, my son cried. And someone heard.
+**59 · 9:10 · His cry**
+I walked until I couldn’t. And when I fell, my son cried for both of us. And someone heard.
 
-**54 · 8:50 · Milk**
+**60 · 9:20 · Milk**
 Herders, walking east like us. A woman I had never seen gave me milk. I have never tasted anything better.
 
-**55 · 9:00 · The green line**
+**61 · 9:30 · The green line**
 Then I saw it.
 
-**56 · 9:10 · Hands in the river**
-I put my hands in the water. It was cold… and it did not end.
+**62 · 9:40 · Hands in the river**
+I put my hands in the water, then Wedja’s. It was cold… and it did not end.
 
-**57 · 9:20 · The river people**
+**63 · 9:50 · The river people**
 The river people took us in. They didn't ask where we came from. The desert was written all over us.
 
-**58 · 9:30 · Sown fields**
+**64 · 10:00 · Sown fields**
 Here, people planted their seed: emmer and barley. The river people said it came from the north, long ago.
 
-**59 · 9:40 · Planting**
+**65 · 10:10 · Planting**
 They didn't beg the sky. The river rose every year by itself, and left black mud behind.
 
-**60 · 9:50 · The sickle**
+**66 · 10:20 · The sickle**
 They cut the grain with sickles of wood, set with teeth of flint, sharp as a lion's tooth.
 
-**61 · 10:00 · Linen**
+**67 · 10:30 · Linen**
 They wore cloth made from a plant, called linen. The first time I touched it, I laughed. It was softer than any skin.
 
-**62 · 10:10 · Rippled pots**
+**68 · 10:40 · Rippled pots**
 Their pots were thinner than my fingernail, combed with ripples, like wind on water.
 
-**63 · 10:20 · Fishing**
+**69 · 10:50 · Fishing**
 And the river fed everyone who reached it. Fish, fowl, grain. Every day. Without being asked.
 
-**64 · 10:30 · River treasures**
+**70 · 11:00 · River treasures**
 They buried their dead facing the setting sun, like us. With ivory combs, green stone… and beads of a strange red metal.
 
-**65 · 10:40 · Years later**
-The desert took our people. The river gave us new ones.
+**71 · 11:10 · Years later**
+Wedja grew up with a fishing net, not a herding stick. The desert took our people. The river gave us new ones.
 
-**66 · 10:50 · Rebirth** · [Card: LAND OF REBIRTH]
-Our hands are still on that wall. Let them stay there. We live here now.
+**72 · 11:20 · Rebirth** · [Card: LAND OF REBIRTH]
+Our hands are still on that wall, Wedja’s and mine. Let them stay there. We live here now.
 
 ---
-**About 769 spoken words in 11:00.** New educational lines compared with v1: frames 3 and 19 (chapter cards with place and date), 5 (monsoon rains), 7 (blood drawn from the neck), 8 (wild sorghum and millet), 10 (walk-in wells), 12 (malachite against glare and flies), 15 (cattle under stone mounds), 16 (burials curled as if asleep), 20 (the rains retreating south), 49 (Badarian chapter card), 58 (emmer and barley from the north), 60 (flint-toothed sickles), 61 (linen), 62 (rippled pots), 64 (ivory, malachite, copper beads).
+**About 851 spoken words over 49 frames in 11:30 (72 frames).**
 
-**Accuracy:** desert life = Nabta Playa / Gebel Ramlah (c. 4600–4400 BC); river life = Badarian (c. 4400–3900 BC). The poor child's funeral and 'ninth night' are story beats. Nebet never names the gods; the song does.
+**New in v3 (28 Nov 2026), compared with v2:** Nebet opens with her name and as Wedja’s mother (frame 2); frame 3 now speaks (“I wasn’t born by this river”); personal lines about her mother’s grinding stone (9) and beads (11, traded in 24), the songs she hums to Wedja (13), Wedja born the last spring the birds came (18), her milk drying up (23, new), the lions’ aftermath (31, new: only Nebet, her son and her father’s water skin), “For him” (39), Wedja’s tiny hand on the wall (56), “cried for both of us” (59), Wedja’s hands in the river (62), grown Wedja with a fishing net (71) and both their hands at the end (72). Frames 41–46 are the silent star-gods scene (`episode-1-star-gods-scene.md`).
+
+**Accuracy:** desert life = Nabta Playa / Gebel Ramlah (c. 4600–4400 BC); river life = Badarian (c. 4400–3900 BC). The poor child’s funeral, the ninth night and the lions are story beats. Nebet never names the gods; the song does.
